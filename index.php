@@ -93,7 +93,7 @@
 					<option value="Male">Male</option>
 					<option value="Female">Female</option>
 					<option value="Other" selected>Other</option>
-					<option value="Blank">Blank</option>
+					<option value="">Blank</option>
 			</select>
 			
 			<br/>

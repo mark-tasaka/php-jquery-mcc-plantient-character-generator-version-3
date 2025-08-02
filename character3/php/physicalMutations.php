@@ -406,11 +406,11 @@ function getPhyicalMutationAdjustments($input, $dieRoll)
                 break;
 
             case 4:
-                $adjustmentArray = array(0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5);
+                $adjustmentArray = array(0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 15);
                 break;
 
             case 5:
-                $adjustmentArray = array(0, 6, 0, 0, 0, 9, 0, 0, 0, 0, 0, 0, 0, 10);
+                $adjustmentArray = array(0, 6, 0, 0, 0, 9, 0, 0, 0, 0, 0, 0, 0, 20);
                 break;
             
             default:
